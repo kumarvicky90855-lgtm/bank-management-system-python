@@ -27,29 +27,31 @@ Python 3, JSON, Streamlit
 - requirements.txt : Dependencies
 
 ## How to Run
-1. Clone the repo
 
+**1. Clone the repo**
 
+```bash
 git clone https://github.com/kumarvicky90855-lgtm/bank-management-system-python.git
 cd bank-management-system-python
+```
 
+**2. Install dependencies**
 
-2. Install dependencies
-
-
+```bash
 pip install -r requirements.txt
+```
 
+**3. Run the terminal version**
 
-3. Terminal version
-
+```bash
 python hello.py
+```
 
+**4. Run the web version**
 
-4. Web version
-
-
+```bash
 streamlit run app.py
-
+```
 
 ## Key Learnings / Bugs Fixed
 - Fixed wrong-PIN IndexError using `if not user:` with a find_user helper
