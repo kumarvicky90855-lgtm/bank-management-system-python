@@ -64,7 +64,7 @@ streamlit run app.py
 - Add Student and Library management modules
 
 ## Screenshots
-![Create Account](bank_management_system.png)
+![Create Account](screenshots/bank_management_system.png)
 
 ## Author
 Vicky Kumar | [GitHub](https://github.com/kumarvicky90855-lgtm) | [LinkedIn](linkedin.com/in/vicky-kumar-23348231b)
